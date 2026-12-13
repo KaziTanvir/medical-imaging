@@ -1,0 +1,29 @@
+﻿id,title,url,access_status
+A01,DICOM PS3.3 C.7.3.1.1.1: Modality,https://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.3.html,Directly inspected defined and retired terms
+A02,FDA: Mammography,https://www.fda.gov/consumers/womens-health-topics/mammography,Indexed authoritative overview
+A03,FDA: Dental cone-beam computed tomography,https://www.fda.gov/radiation-emitting-products/medical-x-ray-imaging/dental-cone-beam-computed-tomography,Indexed authoritative overview
+A04,Review of clinical Cerenkov luminescence imaging,https://pmc.ncbi.nlm.nih.gov/articles/PMC9957555/,Indexed review
+A05,Principles and key technologies of magnetic particle imaging,https://pubmed.ncbi.nlm.nih.gov/41387229/,Abstract inspected; MPI specifically
+A06,The magnetocardiogram,https://pmc.ncbi.nlm.nih.gov/articles/PMC11139488/,Indexed review; cardiac biomagnetism
+A07,Photoacoustic imaging tutorial review,https://pmc.ncbi.nlm.nih.gov/articles/PMC10249868/,Indexed review; photoacoustics specifically
+A08,NIDDK: Diagnostic tests,https://www.niddk.nih.gov/health-information/diagnostic-tests,Indexed overview; gastrointestinal procedures
+A09,OCT in ophthalmology: present and future applications,https://pmc.ncbi.nlm.nih.gov/articles/PMC11854452/,Indexed review; ophthalmic OCT specifically
+A10,Near-infrared diffuse optical tomography,https://pubmed.ncbi.nlm.nih.gov/14646043/,Indexed review; diffuse optical methods
+A11,FDA: Thermogram no substitute for mammogram,https://www.fda.gov/consumers/consumer-updates/breast-cancer-screening-thermogram-no-substitute-mammogram,Source text inspected
+A12,Electrical impedance tomography: innovations to bedside solutions,https://pmc.ncbi.nlm.nih.gov/articles/PMC12444238/,Source excerpt inspected
+A13,Microwave imaging for early breast cancer detection,https://pubmed.ncbi.nlm.nih.gov/35621887/,Indexed review
+A14,Review of the forward problem in electrocardiographic imaging,https://pubmed.ncbi.nlm.nih.gov/42346887/,Indexed review
+A15,"Histology, Staining (NCBI Bookshelf)",https://www.ncbi.nlm.nih.gov/books/NBK557663/,Indexed textbook chapter
+A16,Optical microscopy for histopathological images,https://pmc.ncbi.nlm.nih.gov/articles/PMC10581782/,Source excerpt inspected
+A17,FDA: Whole slide imaging system classification,https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfTPLC/tplc.cfm?id=PSY,Indexed device definition
+A18,"Spatial molecular profiling: platforms, applications and analysis tools",https://pmc.ncbi.nlm.nih.gov/articles/PMC8138878/,Indexed review
+A19,Spatial omics in clinical research,https://pmc.ncbi.nlm.nih.gov/articles/PMC12071594/,Source table excerpt inspected
+A20,Slide Over: Advances in Slide-Free Optical Microscopy,https://pmc.ncbi.nlm.nih.gov/articles/PMC8883436/,Indexed review
+A21,Light sheet microscopy for histopathology applications,https://pmc.ncbi.nlm.nih.gov/articles/PMC6694372/,Indexed review
+A22,RSNA centennial review of antiquated radiologic procedures,https://pubmed.ncbi.nlm.nih.gov/25208290/,Indexed historical review
+A23,British Institute of Radiology: 1970s diagnostic imaging,https://www.bir.org.uk/useful-information/history-of-radiology/1970s/1970s-diagnostic-imaging/,Indexed historical overview
+A24,Biomedical application of terahertz imaging: narrative review,https://pmc.ncbi.nlm.nih.gov/articles/PMC10722018/,Indexed review
+A25,DermNet: Histology stains,https://dermnetnz.org/topics/histology-stains,Source excerpt inspected
+A26,UT Health San Antonio: Special stains,https://lsom.uthscsa.edu/pathology/reference-labs/histology-immunohistochemistry-laboratory/laboratory-services-2/special-stains/,Indexed laboratory reference
+A27,Photon absorption remote sensing (PARS),https://pmc.ncbi.nlm.nih.gov/articles/PMC13346897/,Indexed review; PARS specifically
+A28,Review of advanced imaging techniques,https://pmc.ncbi.nlm.nih.gov/articles/PMC3385156/,Indexed review; super-resolution microscopy

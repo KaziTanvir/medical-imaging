@@ -1,0 +1,3 @@
+# Expanded imaging atlas
+
+285 named entries in nine domains. This is not an exhaustive inventory of all known techniques. Includes acquisitions, protocols, hardware, stains, measurements, derived maps and historical techniques. Context labels are approximate and do not imply authorization. DICOM examples checked against PS3.3 C.7.3.1.1.1; actual series metadata must be inspected. Source links retrieved or indexed, not all exact claims independently verified. The original claim audit and glossary remain unchanged and apply to the original release; the atlas has a separate contextual mapping CSV. No new clinical scans are bundled; domain diagrams are conceptual signal pathways. Not for diagnosis.

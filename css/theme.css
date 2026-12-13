@@ -1,0 +1,60 @@
+/* Dual-theme layer. The original stylesheet remains unchanged. */
+.theme-toggle { flex: 0 0 auto; white-space: nowrap; min-width: 88px; }
+.theme-toggle .theme-moon { display: none; }
+:root[data-theme="light"] .theme-toggle .theme-sun { display: none; }
+:root[data-theme="light"] .theme-toggle .theme-moon { display: block; }
+.topbar .breadcrumb { min-width: 0; overflow-wrap: anywhere; }
+@media (max-width: 1100px) { .top-status { display: none; } .theme-toggle { margin-left: auto; } }
+@media (max-width: 480px) { .topbar { gap: 8px; padding-inline: 12px; } .theme-toggle { min-width: 0; padding-inline: 10px; } .topbar .menu-toggle { padding-inline: 10px; } .breadcrumb { font-size: .8rem; } }
+
+:root[data-theme="light"] {
+  color-scheme: light;
+  --bg: #f2f6fa;
+  --panel: rgba(255,255,255,.95);
+  --panel-solid: #ffffff;
+  --panel-hover: #e9f3f7;
+  --cyan: #006478;
+  --emerald: #08744e;
+  --amber: #895014;
+  --text: #15263b;
+  --muted: #465a70;
+  --line: #c3d1de;
+  --focus: #0059b3;
+  --shadow: 0 10px 28px rgba(32,58,82,.07);
+  --light-tint: #eaf3f7;
+  --light-border: #95adbd;
+}
+[data-theme="light"] body::before { background: radial-gradient(ellipse at 85% 8%, #d9eef1, transparent 50%); }
+[data-theme="light"] .sidebar { background: #ffffff; }
+[data-theme="light"] .topbar { background: #f7fafdF2; }
+[data-theme="light"] .nav-link:hover, [data-theme="light"] .nav-link[aria-current="page"] { background: #e6f3f5; border-color: #b8d4dc; }
+[data-theme="light"] :is(.hero,.modality-hero,.atlas-hero) { background: radial-gradient(ellipse at 90% 10%, #dceef4, transparent 65%), var(--panel); }
+[data-theme="light"] .btn { background: #f7fafc; border-color: var(--light-border); }
+[data-theme="light"] .btn:hover { background: #dceff3; border-color: var(--cyan); }
+[data-theme="light"] .btn.primary { color: #fff; background: var(--cyan); border-color: var(--cyan); }
+[data-theme="light"] .btn.primary:hover { background: #004c5c; }
+[data-theme="light"] :is(.filter,.band,.sound-button) { background: #f7fafc; border-color: var(--light-border); }
+[data-theme="light"] :is(.filter,.band,.sound-button):is(:hover,[aria-pressed="true"]) { background: #e0f2f5; color: var(--cyan); border-color: var(--cyan); }
+[data-theme="light"] .modality-icon { background: #e6f2f5; border-color: #b7d0da; }
+[data-theme="light"] .tag { background: #e8f6ee; border-color: #a9cdb9; }
+[data-theme="light"] .tag.ion { background: #fff4e6; border-color: #d9bd98; }
+[data-theme="light"] :is(.spectrum-readout,.formula,.notice,.equation,.lab,.viewer-controls,.feedback,.ref-card) { background: #f5f9fc; border-color: var(--light-border); }
+[data-theme="light"] .notice { border-left-color: var(--emerald); }
+[data-theme="light"] .formula { border-left-color: var(--cyan); }
+[data-theme="light"] th { background: #e8f1f6; }
+[data-theme="light"] :is(input[type="search"],select,textarea,.atlas-filters input,.atlas-filters select,.ref-controls input[type="search"]) { background: #fff; color: var(--text); border-color: var(--light-border); }
+[data-theme="light"] .lab-result { background: #e7f6ee; border-color: #8fbba8; color: #15553e; }
+[data-theme="light"] .scan-frame { background: #eff4f8; border-color: var(--light-border); }
+[data-theme="light"] .answer-option { background: #fff; border-color: var(--light-border); }
+[data-theme="light"] .answer-option:not(:disabled):hover { background: #e5f2f6; }
+[data-theme="light"] .answer-option.correct { background: #e5f5eb; border-color: var(--emerald); }
+[data-theme="light"] .answer-option.incorrect { background: #fff0df; border-color: var(--amber); }
+[data-theme="light"] .ref-status.direct { color: var(--emerald); }
+[data-theme="light"] .atlas-code { background: #e5f2f6; border-color: #aacbd5; }
+[data-theme="light"] .atlas-diagram svg rect { fill: #edf5f9; stroke: #90acbb; }
+[data-theme="light"] .atlas-diagram svg text { fill: var(--text); }
+[data-theme="light"] .atlas-diagram svg text[fill="#00F0FF"] { fill: var(--cyan); }
+[data-theme="light"] .atlas-diagram svg path { stroke: var(--emerald); }
+/* Preserve scan grayscale, canvas pixels, and original dark scientific schematics. */
+[data-theme="light"] .hero-art svg { background: #091522; border-radius: 14px; }
+[data-theme="light"] .viewer-screen { --cyan: #00F0FF; --muted: #A8B9CE; --line: #263c52; --text: #F0F5FC; color-scheme: dark; }

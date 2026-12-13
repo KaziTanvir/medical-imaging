@@ -1,0 +1,8 @@
+Expanded atlas validation
+20 HTML pages, 5,044 relative resource/anchor checks, zero failures (static parser).
+Seven original JavaScript modules byte-identical; original stylesheet byte-identical: True
+Eight JavaScript syntax checks passed.
+Chromium atlas search, domain, DICOM code, status, selection, clear, empty state and reset passed (inlined resources).
+All 20 pages loaded in Chromium at 390 and 1440 px with inlined resources; no overflow.
+Page JavaScript errors: []
+Limits: no live GitHub deployment or actual cross-reload storage test; browser checks used inlined resources. Existing medical content not independently revalidated; atlas source mapping is contextual, not exhaustive passage-level review.
