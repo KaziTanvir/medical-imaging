@@ -1,0 +1,94 @@
+Browser navigation to file:// and localhost was blocked by environment policy. Tests used actual HTML with CSS/JS inlined in Chromium via set_content. Internal navigation was checked statically.
+Internal links checked: 334; errors: []
+[
+  {
+    "page": "xray",
+    "viewport": 1440,
+    "initial": "Optical thickness μx = 1.00\nPrimary transmission = 36.8%\nRemoved from primary beam = 63.2%",
+    "changed": "Optical thickness μx = 0.00\nPrimary transmission = 100.0%\nRemoved from primary beam = 0.0%",
+    "reset": "pass",
+    "overflow": "pass",
+    "JS_errors": []
+  },
+  {
+    "page": "ct",
+    "viewport": 1440,
+    "initial": "Display interval: -160.0 to 240.0 HU\nTarget: 60 HU → gray 140 / 255\nGantry angle: 0°",
+    "changed": "Display interval: -160.0 to 240.0 HU\nTarget: 1000 HU → gray 255 / 255\nGantry angle: 0°",
+    "reset": "pass",
+    "overflow": "pass",
+    "JS_errors": []
+  },
+  {
+    "page": "mri",
+    "viewport": 1440,
+    "initial": "Hydrogen resonance = 63.87 MHz\nMz / M₀ = 0.221\nMxy / M₀ = 0.135\nElapsed: 200 ms",
+    "changed": "Hydrogen resonance = 127.74 MHz\nMz / M₀ = 0.221\nMxy / M₀ = 0.135\nElapsed: 200 ms",
+    "reset": "pass",
+    "overflow": "pass",
+    "JS_errors": []
+  },
+  {
+    "page": "ultrasound",
+    "viewport": 1440,
+    "initial": "Round-trip time = 64.94 µs\nWavelength = 0.308 mm\nDoppler shift = 1623.4 Hz",
+    "changed": "Round-trip time = 64.94 µs\nWavelength = 0.308 mm\nDoppler shift = 0.0 Hz",
+    "reset": "pass",
+    "overflow": "pass",
+    "JS_errors": []
+  },
+  {
+    "page": "nuclear",
+    "viewport": 1440,
+    "initial": "PET: two ≈511 keV annihilation photons\nPhysical half-lives: 1.00\nRemaining activity: 50.00%",
+    "changed": "PET: two ≈511 keV annihilation photons\nPhysical half-lives: 2.00\nRemaining activity: 25.00%",
+    "reset": "pass",
+    "overflow": "pass",
+    "JS_errors": []
+  },
+  {
+    "page": "xray",
+    "viewport": 390,
+    "initial": "Optical thickness μx = 1.00\nPrimary transmission = 36.8%\nRemoved from primary beam = 63.2%",
+    "changed": "Optical thickness μx = 0.00\nPrimary transmission = 100.0%\nRemoved from primary beam = 0.0%",
+    "reset": "pass",
+    "overflow": "pass",
+    "JS_errors": []
+  },
+  {
+    "page": "ct",
+    "viewport": 390,
+    "initial": "Display interval: -160.0 to 240.0 HU\nTarget: 60 HU → gray 140 / 255\nGantry angle: 0°",
+    "changed": "Display interval: -160.0 to 240.0 HU\nTarget: 1000 HU → gray 255 / 255\nGantry angle: 0°",
+    "reset": "pass",
+    "overflow": "pass",
+    "JS_errors": []
+  },
+  {
+    "page": "mri",
+    "viewport": 390,
+    "initial": "Hydrogen resonance = 63.87 MHz\nMz / M₀ = 0.221\nMxy / M₀ = 0.135\nElapsed: 200 ms",
+    "changed": "Hydrogen resonance = 127.74 MHz\nMz / M₀ = 0.221\nMxy / M₀ = 0.135\nElapsed: 200 ms",
+    "reset": "pass",
+    "overflow": "pass",
+    "JS_errors": []
+  },
+  {
+    "page": "ultrasound",
+    "viewport": 390,
+    "initial": "Round-trip time = 64.94 µs\nWavelength = 0.308 mm\nDoppler shift = 1623.4 Hz",
+    "changed": "Round-trip time = 64.94 µs\nWavelength = 0.308 mm\nDoppler shift = 0.0 Hz",
+    "reset": "pass",
+    "overflow": "pass",
+    "JS_errors": []
+  },
+  {
+    "page": "nuclear",
+    "viewport": 390,
+    "initial": "PET: two ≈511 keV annihilation photons\nPhysical half-lives: 1.00\nRemaining activity: 50.00%",
+    "changed": "PET: two ≈511 keV annihilation photons\nPhysical half-lives: 2.00\nRemaining activity: 25.00%",
+    "reset": "pass",
+    "overflow": "pass",
+    "JS_errors": []
+  }
+]

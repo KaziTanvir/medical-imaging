@@ -1,0 +1,23 @@
+FINAL RELEASE QA | 2026-12-13
+
+Static verification
+- All nine HTML pages parsed; 2,302 local href/src/fragment checks passed, no missing local files or anchors, no duplicate HTML IDs.
+- Node syntax checks passed for all seven JavaScript files.
+- Six inherited Phase 3 JavaScript modules are byte-for-byte identical to their prior versions. New reference library has its own module.
+- 476 audit records checked for valid reference IDs (1–27), including 177 statement groups, 84 table rows, 14 formula blocks, 35 comparison cells, 8 spectrum readouts, 26 quiz explanations and 132 glossary definitions.
+- 27 source entries: 19 direct page opens, 7 indexed records, 1 independently corroborated directory. Five Commons metadata/licensing records directly inspected. These are not guarantees of future source access or clinical accuracy.
+
+Chromium browser checks (actual HTML with local CSS and JS inlined)
+- Glossary search, modality/category filtering, no-match state and reset: PASS.
+- Bibliography access filter and reset: PASS.
+- Claim-register search and reset: PASS.
+- Clicking a citation reveals its source even if the bibliography filter had hidden it: PASS.
+- All 9 pages at 390px and 1440px viewport widths: no horizontal page overflow.
+- Regression smoke checks: home ionizing filter, viewer phantom/preset/inversion/reset, case quiz start: PASS.
+- No JavaScript page errors observed in these tests.
+- Direct browser HTTP navigation blocked by environment (net::ERR_BLOCKED_BY_ADMINISTRATOR). Actual localStorage across real reloads and live GitHub deployment NOT tested. Phase 3 reports document earlier mocked storage tests.
+
+Clinical validation
+- Source-mapping audit is not an exhaustive line-by-line fact verification. Six claim records have targeted content checks. Remaining mapped statement groups require full source passage review and independent medical/physics review.
+- Clinical images are linked only. Actual scan pixels and anatomical labels for future user-supplied images are not validated.
+- Not a clinical PACS, patient diagnostic tool, radiation-dose estimator or scan protocol recommender.

@@ -1,0 +1,8 @@
+Comparator: radiation, search, reset; viewer: phantom, preset, inversion, annotation, width=1, zoom, reset, MRI units; passed
+Quiz: case/topic filter, correct/incorrect feedback, pause/reload/resume, score, review, retry missed, flashcard reveal/rating, mocked storage; passed
+compare layout 390px: no page overflow
+quiz layout 390px: no page overflow
+compare layout 1440px: no page overflow
+quiz layout 1440px: no page overflow
+No JavaScript page errors. Tests use actual source inlined via set_content; storage was mocked across document loads because browser navigation is blocked. Real browser persistence and localhost/GitHub deployment not tested.
+345 static local links/anchors checked, zero errors. 26 question records with four unique choices and valid reference IDs.
