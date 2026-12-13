@@ -4,7 +4,7 @@ Static multipage educational application: HTML5, CSS3, vanilla JavaScript, inlin
 
 ## Run
 
-Website: https://kazitanvir.github.io/medical-imaging/
+Extract the ZIP, enter this folder, run `python3 -m http.server 8000`, then open http://localhost:8000 in a browser. See [deployment instructions](audit/DEPLOYMENT.md) for GitHub Pages.
 
 ## Included
 
@@ -27,3 +27,7 @@ Open `atlas.html` or follow the homepage gateway. 285 named techniques across ni
 ## Light and dark themes
 
 Use the Light/Dark button in the top bar on any of the 20 pages. Dark is the default. The selected theme is stored locally under `medical-imaging.theme.v1` and is independent of quiz progress. If local storage is unavailable, the toggle still works on the current page but the preference may not persist. Medical image canvases and scientific diagram panels retain their original dark display colors. No clinical content or original JavaScript modules were changed.
+
+## v3 detailed edition
+
+Open `atlas.html`, search a technique, then click **Read detailed page**. The `techniques/` directory contains 285 standalone HTML lessons with both themes. Preserve this directory when deploying. Run `python3 -m http.server 8000` from the project root. New references and scope limitations are in `audit/detail-sources.csv`, `audit/detail-techniques.csv` and `audit/DETAIL_SCOPE.md`.

@@ -1,0 +1,3 @@
+# Detailed technique pages
+
+285 static technique pages; 20 existing pages retained. Every existing atlas entry has a dedicated link. Individual mechanism, output/use and pitfalls are author-written; family background, schematic, quality and safety notes are shared by 33 groups. Selected worked equations are hypothetical. No new clinical images or patient-specific recommendations. All new references are contextual, not passage-level claim verification. Independent radiologist/medical physicist/pathologist review remains outstanding. The original viewer, simulations, quiz bank and storage logic are unchanged.

@@ -1,0 +1,10 @@
+HTML pages: 305 (285 new, 20 existing)
+Local link and anchor checks: 33405; failures: 0
+All JavaScript syntax checks passed.
+Original JS and CSS preserved byte-for-byte: 12 files.
+Inlined file content (local HTTP navigation unavailable)
+Atlas search and detail links passed.
+36 representative page/theme/viewport combinations: horizontal overflow and recall toggles passed.
+Real browser preference persistence not verified; page content inlined.
+No JavaScript page errors in representative tests.
+Live GitHub deployment not tested. Independent medical review and full passage-level verification remain outstanding.
