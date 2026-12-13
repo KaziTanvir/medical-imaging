@@ -4,7 +4,7 @@ Static multipage educational application: HTML5, CSS3, vanilla JavaScript, inlin
 
 ## Run
 
-Extract the ZIP, enter this folder, run `python3 -m http.server 8000`, then open http://localhost:8000 in a browser. See [deployment instructions](audit/DEPLOYMENT.md) for GitHub Pages.
+Website: https://kazitanvir.github.io/medical-imaging/
 
 ## Included
 
